@@ -1,1 +1,1 @@
-# harvard-cs50
+# cs50
